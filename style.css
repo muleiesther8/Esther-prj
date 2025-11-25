@@ -7,7 +7,7 @@ body {
 }
 
 header {
-  background: #6a4c93;
+  background: #4c9355;
   color: white;
   text-align: center;
   padding: 1rem;
@@ -17,7 +17,7 @@ nav ul {
   list-style: none;
   padding: 0;
   display: flex;
-  justify-content: center;
+  justify-content: left;
 }
 
 nav ul li {
@@ -35,6 +35,15 @@ article {
   padding: 1.5rem;
   max-width: 600px;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+footer {
+  position: fixed;   /* keeps it stuck at the bottom */
+  bottom: 0;         /* aligns it to the bottom edge */
+  width: 100%;       /* stretches across the page */
+  text-align: center;/* centers the text horizontally */
+  background: #4c9355; /* optional: match your header color */
+  color: white;      /* makes text visible */
+  padding: 0.5rem;   /* adds some breathing space */
 }
 .hidden {
   display: none;
